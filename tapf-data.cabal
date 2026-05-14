@@ -1,0 +1,20 @@
+cabal-version:      3.0
+name:               tapf-data
+version:            0.1.0.0
+license:            MIT
+license-file:       LICENSE
+author:             Pedro Vasconcelos
+maintainer:         pbv@dcc.fc.up.pt
+category:           Data
+build-type:         Simple
+
+extra-doc-files:    CHANGELOG.md
+
+
+executable tapf-data
+    main-is:          Main.hs
+    other-modules:    Queue, Deque, Zippers
+    build-depends:    base ^>=4.18.3.0, QuickCheck
+    hs-source-dirs:   src
+    default-language: Haskell2010
+    default-extensions: TemplateHaskell
